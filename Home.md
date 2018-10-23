@@ -5,4 +5,4 @@ The members of this team are S. Douglas, J. Katter, S. Schellenberger, P. Zann.
 
 [Our answer to Aufgabe 5 from 16.10.2018 is an xml file.](https://github.com/sweIhm-ws2018-19/skillproject-di-6/blob/UML/UML/Ü1/Aufgabe%205.xml)
 
-[This is Aufgabe5 as a picture.]( skillproject-di-6/Aufgabe 5.png )
+[This is Aufgabe5 as a picture.]( https://github.com/sweIhm-ws2018-19/skillproject-di-6/blob/master/Aufgabe%205.png )
