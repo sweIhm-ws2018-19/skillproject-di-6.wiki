@@ -8,6 +8,10 @@ Links to the Files:
 
 [Task 3](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-di-6/master/UML/%C3%9C2/Blatt%202%2C%20%C3%9Cbung3.jpg)
 
+[Task 4](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-di-6/master/UML/%C3%9C2/%C3%9Cbungsblatt2%2CAufgabe4.png)
+
+[Task 5](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-di-6/master/UML/%C3%9C2/%C3%9Cbungsblatt2%2CAufgabe5.png)
+
 
 
 [Task 7](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-di-6/master/UML/%C3%9C2/Aufgabe7-Klassendiagramm.png)
