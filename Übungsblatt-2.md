@@ -2,6 +2,8 @@ This is the Wiki of the second excercise.
 
 Links to the Files:
 
+[Task 1](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-di-6/master/UML/%C3%9C2/Aufgabe1%2C%C3%9Cbungsblatt2.png)
+
 
 [Task 7](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-di-6/master/UML/%C3%9C2/Aufgabe7-Klassendiagramm.png)
 
