@@ -16,5 +16,6 @@ Features:
 1. Level ändern
 1. Kategorie ändern
 1. Skill stellt Random Fragen (aus allen Kategorien und Leveln)
+1. Skill bewertet das Ergebnis
 1. Hilfestellung zur Frage
 1. Hilfe
