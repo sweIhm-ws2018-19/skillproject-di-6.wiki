@@ -11,8 +11,7 @@ Features:
 1. Spielmodus wählen (Einzelspieler oder Duell)
 1. gebe Kategorie
 1. gebe Level an
-1. Skill stellt Frage
-1. Akteur gibt Antwort
+1. Frage beantworten
 1. Skill bewertet Antwort
 1. Level ändern
 1. Kategorie ändern
