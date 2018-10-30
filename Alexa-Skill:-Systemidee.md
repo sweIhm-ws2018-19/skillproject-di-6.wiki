@@ -8,7 +8,7 @@ Akteur: User
 
 Features: 
 1. öffne Gehirnjogging
-1. Spielmodus wählen (Einzelspieler, Duell, Randomfragen)
+1. Spielmodus wählen (Einzelspieler, Duell)
 1. gebe Kategorie
 1. gebe Level an
 1. Frage beantworten
