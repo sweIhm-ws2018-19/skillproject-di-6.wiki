@@ -9,6 +9,7 @@ Akteur: User
 Features: 
 1. öffne Gehirnjogging
 1. Spielmodus wählen (Einzelspieler, Duell)
+1. Usernamen erkennen (nur Einzelspielermodus)
 1. gebe Kategorie
 1. gebe Level an
 1. Frage beantworten/Aufgabe lösen
@@ -16,5 +17,6 @@ Features:
 1. Level ändern
 1. Kategorie ändern
 1. Skill bewertet das Ergebnis
+1. Highscore speichern und wiedergeben
 1. Hilfestellung zur Frage
 1. Hilfe
