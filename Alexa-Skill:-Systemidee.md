@@ -20,3 +20,5 @@ Features:
 1. Highscore speichern und wiedergeben
 1. Hilfestellung zur Frage
 1. Hilfe
+
+Einen ersten Entwurf kann man hier sehen: [Alexa Get Story Line](https://getstoryline.com/shared/projects/dd43c6fd924b6b2df02402131340ccb2b1b94f66)
