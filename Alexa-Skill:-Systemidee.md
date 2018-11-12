@@ -23,4 +23,10 @@ Features:
 
 Einen ersten Entwurf kann man hier sehen: [Alexa Get Story Line](https://getstoryline.com/shared/projects/dd43c6fd924b6b2df02402131340ccb2b1b94f66)
 
+Das ist das Fachklassendigramm.
+
 ![Das PNG zum Fachklassendiagramm](https://github.com/sweIhm-ws2018-19/skillproject-di-6/blob/master/Gehirnjogging/0.Sprint/Fachklassenmodell.png)
+
+Das ist das Anwendungsfalldiagramm.
+
+![Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-di-6/blob/master/Gehirnjogging/0.Sprint/Anwenungsfalldiagramm%20Gehirnjogging.jpg)
