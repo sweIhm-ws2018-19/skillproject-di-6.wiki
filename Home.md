@@ -1,3 +1,4 @@
+# Systemidee
 Gruppe Di-6: Sarah Douglas, Janike Katter, Sandra Schellenberger, Patrick Zann
 
 Arbeitsname: Gehirnjogging
@@ -8,7 +9,7 @@ Akteur: User
 
 Features: 
 1. öffne Gehirnjogging
-1. Spielmodus wählen (Einzelspieler, Duell)
+1. Spielmodus wählen (Einzelspieler, Duell) _[verworfen]_
 1. Usernamen erkennen (nur Einzelspielermodus)
 1. gebe Kategorie
 1. gebe Level an
