@@ -1,3 +1,9 @@
 [1. Systemidee](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki#Systemidee)
 
 [2. Sprint 1](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-1)
+
+[2.1 Ziele](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-1#Ziele-für-diesen-Sprint)
+
+[2.2 Wie funktioniert der Skill](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-1#wie-funktioniert-der-skill)
+
+[2.3 Grenzen des Skills](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-1#grenzen)
