@@ -7,3 +7,5 @@
 [2.2 Wie funktioniert der Skill](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-1#wie-funktioniert-der-skill)
 
 [2.3 Grenzen des Skills](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-1#grenzen)
+
+[2.4 UML Diagramm](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-1#uml-diagramm)
