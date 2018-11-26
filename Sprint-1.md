@@ -25,3 +25,8 @@
 ### UML Diagramm:
 #### [Sequenzdiagramm](https://github.com/sweIhm-ws2018-19/skillproject-di-6/blob/master/Gehirnjogging/1.Sprint/Sequenzdiagramm%20Sprint%201.png)
 ![Sequnezdiagramm, unter Gehirnjogging/1.Sprint/ zu finden](https://github.com/sweIhm-ws2018-19/skillproject-di-6/blob/master/Gehirnjogging/1.Sprint/Sequenzdiagramm%20Sprint%201.png)
+
+### Aufgetretene Fehler:
+* Im Kategorie und Level Handler sind NullPointerExceptions aufgetreten. Dies konnte durch eine Änderung des statischen Objects behoben werden.
+* Bei der Compilierung des Mavenprojekts wurde das package org.junit für unsere JUnit Tests nicht gefunden. Dieses Problem konnte mit einer Änderung des pom.xml behoben werden, in dem die JUnit Version in [] geschrieben und damit erzwungen wurde.
+* Beim Aufrufen des UsernamenSpeichernIntents konnte nicht in den Handler gesprungen werden. Hier war ein kleiner unscheinbarer Tippfehler der Grund unseres Verzweifelns.
