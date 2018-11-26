@@ -20,3 +20,7 @@
 * Die Spieleranzahl ist auf mindestens 1 und maximal 4 Spieler begrenzt.
 * Die Levelbezeichnungen sind 'einfach', 'mittel', 'schwer', 'anspruchsvoll'
 * Die Kategorien sind 'Mathe', 'Logik', 'Geographie', 'Gehirntraining'
+
+### UML Diagramm:
+#### [Sequenzdiagramm](https://github.com/sweIhm-ws2018-19/skillproject-di-6/blob/master/Gehirnjogging/1.Sprint/Sequenzdiagramm%20Sprint%201.png)
+![Sequnezdiagramm, unter Gehirnjogging/1.Sprint/ zu finden](https://github.com/sweIhm-ws2018-19/skillproject-di-6/blob/master/Gehirnjogging/1.Sprint/Sequenzdiagramm%20Sprint%201.png)
