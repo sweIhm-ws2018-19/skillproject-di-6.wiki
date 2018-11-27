@@ -1,4 +1,4 @@
-# 2. Sprint
+# Sprint 2
 
 ### Ziele des Sprints:
 * Model ausbauen und mit Handlern verbinden
