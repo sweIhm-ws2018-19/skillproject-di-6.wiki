@@ -11,3 +11,7 @@
 [2.4 UML Diagramm](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-1#uml-diagramm)
 
 [2.5 Aufgetretene Fehler](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-1#aufgetretene-fehler)
+
+[3. Sprint 2](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-2#sprint-2)
+
+[3.1 Ziele des Sprints](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-2#ziele-des-sprints)
