@@ -24,7 +24,7 @@ Sprint 2
 
 ### UML Diagramm
 
-# Sequenzdiagramm
+##### Sequenzdiagramm
 
 ![](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-di-6/Sprint-2/Sequenzdiagramm%20Sprint%202.png)# 
 
