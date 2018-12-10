@@ -16,3 +16,20 @@
 
 * Alexa bewerte die gegebene Antwort und gibt im Falle einer falsch Antwort die richte Antwort aus
 
+### Grenzen 
+
+* Momentan gibt es nur jeweils eine Frage pro Kategorie -außer Gedächtnistraining- und Level
+
+### UML Diagramm
+
+### Auftretende Fehler
+
+* Unser Skill wird auf travis.ci gebaut, aber die Alexa Console findet beim testen unseren BraingainStreamHandler nicht. Wir haben den Fehler bisher noch nicht gefunden.
+
+* Als wir versuchten unseren funktionierenden Code von unserem Skill nochmal ausprobiert haben, bekamen wir den selben fehler wie oben.
+
+### Sonstiges
+
+* Die DynamoDB wurde verworfen zugunsten von Serialisierung
+
+
