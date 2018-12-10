@@ -20,7 +20,7 @@
 
 [3.3 Grenzen des Skills](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-2#grenzen)
 
-[3.4 UML Diagramm]()
+[3.4 UML Diagramm](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-2#uml-diagramm)
 
 [3.5 Auftretene Fehler]()
 
