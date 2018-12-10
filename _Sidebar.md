@@ -18,4 +18,10 @@
 
 [3.2 Wie funktioniert der Skill](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-2#wie-funktioniert-der-skill)
 
-[3.3 Grenzen des Skills](
+[3.3 Grenzen des Skills](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-2#grenzen)
+
+[3.4 UML Diagramm]()
+
+[3.5 Auftretene Fehler]()
+
+[3.6 Sonstiges]()
