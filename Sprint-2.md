@@ -10,6 +10,7 @@
 
 ### Wie funktioniert der Skill?
 
+
 * Alexa, stelle nächste Frage! - Alexa stellt eine Frage aus der richtigen Kategorie und dem richtigen Level
 
 * Alexa, die Antwort ist: der Zweite! - Alexa speichert die Antwort und vergeicht sie mit der richtige Antwort
@@ -18,17 +19,22 @@
 
 ### Grenzen 
 
+
 * Momentan gibt es nur jeweils eine Frage pro Kategorie -außer Gedächtnistraining- und Level
 
 ### UML Diagramm
 
+
+
 ### Auftretende Fehler
+
 
 * Unser Skill wird auf travis.ci gebaut, aber die Alexa Console findet beim testen unseren BraingainStreamHandler nicht. Wir haben den Fehler bisher noch nicht gefunden.
 
 * Als wir versuchten unseren funktionierenden Code von unserem Skill nochmal ausprobiert haben, bekamen wir den selben fehler wie oben.
 
 ### Sonstiges
+
 
 * Die DynamoDB wurde verworfen zugunsten von Serialisierung
 
