@@ -24,4 +24,4 @@
 
 [3.5 Auftretene Fehler](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-2#auftretende-fehler)
 
-[3.6 Sonstiges]()
+[3.6 Sonstiges](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-2#sonstiges)
