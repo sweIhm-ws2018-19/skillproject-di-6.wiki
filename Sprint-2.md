@@ -1,4 +1,4 @@
-# Sprint 2
+Sprint 2
 
 ### Ziele des Sprints:
 * Model ausbauen und mit Handlern verbinden
@@ -24,7 +24,7 @@
 
 ### UML Diagramm
 
-
+![](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-di-6/Sprint-2/Sequenzdiagramm%20Sprint%202.png)# 
 
 ### Auftretende Fehler
 
