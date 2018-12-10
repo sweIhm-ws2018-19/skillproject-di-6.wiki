@@ -15,3 +15,7 @@
 [3. Sprint 2](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-2#sprint-2)
 
 [3.1 Ziele des Sprints](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-2#ziele-des-sprints)
+
+[3.2 Wie funktioniert der Skill](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-2#wie-funktioniert-der-skill)
+
+[3.3 Grenzen des Skills](
