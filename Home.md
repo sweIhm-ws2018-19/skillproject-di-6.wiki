@@ -16,7 +16,7 @@ Features:
 1. Frage beantworten/Aufgabe lösen
 1. Skill bewertet Antwort
 1. Level ändern _[verworfen]_
-1. Kategorie ändern_[verworfen]_
+1. Kategorie ändern _[verworfen]_
 1. Skill bewertet das Ergebnis
 1. Highscore speichern und wiedergeben
 1. Hilfestellung zur Frage
