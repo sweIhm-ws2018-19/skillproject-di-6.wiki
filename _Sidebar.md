@@ -25,3 +25,13 @@
 [3.5 Auftretene Fehler](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-2#auftretende-fehler)
 
 [3.6 Sonstiges](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-2#sonstiges)
+
+[4. Sprint 3](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-3#sprint-3)
+
+[4.1 Ziele des Sprints](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-3#ziele-des-sprints)
+
+[4.2 Wie funktioniert der Skill](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-3#wie-funktioniert-der-skill)
+
+[4.3 Grenzen](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-3#grenzen)
+
+[4.4 UML-Diagramme](https://github.com/sweIhm-ws2018-19/skillproject-di-6/wiki/Sprint-3#uml-diagramme)
