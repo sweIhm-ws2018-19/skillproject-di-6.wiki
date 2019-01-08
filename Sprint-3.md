@@ -22,4 +22,7 @@
 * Dynamo DB konnte nicht benutzt werden
 
 ## UML-Diagramme
+### Aktivitätsdiagramm
 ![](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-di-6/Sprint-3/Braingain%20Aktivit%C3%A4tsdiagramm.jpg)
+### Sequenzdiagramm
+![](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-di-6/Sprint-3/Sequenzdiagramm3.png)
