@@ -3,7 +3,7 @@
 ## Ziele des Sprints
 * vollständig lauffähige Version
 * Kofferpacken
-* ausbau an Fragen
+* Ausbau an Fragen
 
 ## Wie funktioniert der Skill?
 * Öffnen des Alexa Skills: "Alexa, öffne Gehirnspiel"
@@ -21,4 +21,4 @@
 * Teilweise erkennt Alexa die Spracheingaben nicht
 
 ## UML-Diagramme
-* noch hinzuzufügen
+* 
