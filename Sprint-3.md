@@ -21,4 +21,4 @@
 * Teilweise erkennt Alexa die Spracheingaben nicht
 
 ## UML-Diagramme
-* 
+* https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-di-6/Sprint-3/Braingain%20Aktivit%C3%A4tsdiagramm.jpg
